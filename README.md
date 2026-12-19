@@ -7,7 +7,9 @@ Install the required dependencies:
 
 pip install -r requirements.txt
 
-Run the main project file:
+Download the required files and put them in a folder
+
+Run the main project file in a seperate script:
 
 python masterProjectFile.py
 
