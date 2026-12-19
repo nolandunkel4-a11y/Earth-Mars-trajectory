@@ -14,3 +14,5 @@ python masterProjectFile.py
 Alternatively, in JupyterLab:
 
 %run masterProjectFile.py
+
+It will ask for an input of earth's angular position. this is in degrees.
